@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-11-28T06:28:26.013Z",
+  "generatedAt": "2026-11-29T06:29:03.362Z",
   "username": "ma-cook",
   "repositoryCount": 27,
   "forksExcluded": true,
   "totals": {
     "years": 6,
-    "commits": 1745,
+    "commits": 1748,
     "stars": 12
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 5648424,
-      "share": 0.8552766441148801,
+      "bytes": 5679867,
+      "share": 0.8557999129112795,
       "color": "#f1e05a"
     },
     {
       "name": "TypeScript",
       "bytes": 702870,
-      "share": 0.10642761500358787,
+      "share": 0.10590319892841699,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "bytes": 165402,
-      "share": 0.0250449448359205,
+      "bytes": 166662,
+      "share": 0.025111384665454255,
       "color": "#563d7c"
     },
     {
       "name": "HTML",
       "bytes": 38770,
-      "share": 0.0058705004249563954,
+      "share": 0.005841573864946188,
       "color": "#e34c26"
     },
     {
       "name": "Rust",
       "bytes": 13168,
-      "share": 0.001993880567341393,
+      "share": 0.00198405583321154,
       "color": "#dea584"
     },
     {
       "name": "PowerShell",
       "bytes": 11234,
-      "share": 0.0017010369299448064,
+      "share": 0.001692655166334936,
       "color": "#5391fe"
     },
     {
       "name": "Shell",
       "bytes": 9192,
-      "share": 0.0013918400801186273,
+      "share": 0.0013849818665613968,
       "color": "#89e051"
     },
     {
       "name": "PLpgSQL",
       "bytes": 7208,
-      "share": 0.0010914255110416739,
+      "share": 0.0010860475733436192,
       "color": "#336790"
     },
     {
       "name": "GLSL",
       "bytes": 4270,
-      "share": 0.0006465575655033223,
+      "share": 0.0006433716895362451,
       "color": "#5686a5"
     },
     {
       "name": "HCL",
       "bytes": 2616,
-      "share": 0.0003961111455167895,
+      "share": 0.00039415933017021473,
       "color": "#844FBA"
     },
     {
       "name": "Dockerfile",
       "bytes": 1053,
-      "share": 0.00015944382118852422,
+      "share": 0.00015865817074512084,
       "color": "#384d54"
     }
   ]
