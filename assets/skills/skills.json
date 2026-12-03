@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-02T06:40:42.296Z",
+  "generatedAt": "2026-12-03T06:42:36.996Z",
   "username": "ma-cook",
   "repositoryCount": 27,
   "forksExcluded": true,
   "totals": {
     "years": 6,
-    "commits": 1754,
-    "stars": 12
+    "commits": 1758,
+    "stars": 13
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 5747644,
-      "share": 0.8569457533754765,
+      "bytes": 5757138,
+      "share": 0.8571321376648957,
       "color": "#f1e05a"
     },
     {
       "name": "TypeScript",
       "bytes": 702870,
-      "share": 0.10479449695823562,
+      "share": 0.10464443714924417,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "bytes": 169102,
-      "share": 0.025212285379418043,
+      "bytes": 169226,
+      "share": 0.025194644131941887,
       "color": "#563d7c"
     },
     {
       "name": "HTML",
       "bytes": 38770,
-      "share": 0.0057804183520007895,
+      "share": 0.005772141118949729,
       "color": "#e34c26"
     },
     {
       "name": "Rust",
       "bytes": 13168,
-      "share": 0.0019632847268286407,
+      "share": 0.0019604734138336352,
       "color": "#dea584"
     },
     {
       "name": "PowerShell",
       "bytes": 11234,
-      "share": 0.001674934737332393,
+      "share": 0.0016725363252587378,
       "color": "#5391fe"
     },
     {
       "name": "Shell",
       "bytes": 9192,
-      "share": 0.0013704824733451447,
+      "share": 0.0013685200197417053,
       "color": "#89e051"
     },
     {
       "name": "PLpgSQL",
       "bytes": 7208,
-      "share": 0.0010746777271401003,
+      "share": 0.0010731388492491527,
       "color": "#336790"
     },
     {
       "name": "GLSL",
       "bytes": 4270,
-      "share": 0.0006366362229312193,
+      "share": 0.0006357245957677416,
       "color": "#5686a5"
     },
     {
       "name": "HCL",
       "bytes": 2616,
-      "share": 0.00039003287100423175,
+      "share": 0.00038947436593171245,
       "color": "#844FBA"
     },
     {
       "name": "Dockerfile",
       "bytes": 1053,
-      "share": 0.00015699717628725384,
+      "share": 0.00015677236518581546,
       "color": "#384d54"
     }
   ]
