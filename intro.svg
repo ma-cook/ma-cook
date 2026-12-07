@@ -302,21 +302,21 @@
       <text class="stat-label" x="600" y="618">COMMITS</text>
       <g>
         <text class="stat-value stat-c-0" x="600" y="668">0</text>
-        <text class="stat-value stat-c-1" x="600" y="668">118</text>
-        <text class="stat-value stat-c-2" x="600" y="668">237</text>
-        <text class="stat-value stat-c-3" x="600" y="668">355</text>
-        <text class="stat-value stat-c-4" x="600" y="668">474</text>
-        <text class="stat-value stat-c-5" x="600" y="668">592</text>
-        <text class="stat-value stat-c-6" x="600" y="668">711</text>
-        <text class="stat-value stat-c-7" x="600" y="668">829</text>
-        <text class="stat-value stat-c-8" x="600" y="668">948</text>
-        <text class="stat-value stat-c-9" x="600" y="668">1,066</text>
-        <text class="stat-value stat-c-10" x="600" y="668">1,185</text>
-        <text class="stat-value stat-c-11" x="600" y="668">1,303</text>
-        <text class="stat-value stat-c-12" x="600" y="668">1,422</text>
-        <text class="stat-value stat-c-13" x="600" y="668">1,540</text>
-        <text class="stat-value stat-c-14" x="600" y="668">1,659</text>
-        <text class="stat-value stat-c-15" x="600" y="668">1,777</text>
+        <text class="stat-value stat-c-1" x="600" y="668">119</text>
+        <text class="stat-value stat-c-2" x="600" y="668">238</text>
+        <text class="stat-value stat-c-3" x="600" y="668">357</text>
+        <text class="stat-value stat-c-4" x="600" y="668">476</text>
+        <text class="stat-value stat-c-5" x="600" y="668">595</text>
+        <text class="stat-value stat-c-6" x="600" y="668">714</text>
+        <text class="stat-value stat-c-7" x="600" y="668">833</text>
+        <text class="stat-value stat-c-8" x="600" y="668">953</text>
+        <text class="stat-value stat-c-9" x="600" y="668">1,072</text>
+        <text class="stat-value stat-c-10" x="600" y="668">1,191</text>
+        <text class="stat-value stat-c-11" x="600" y="668">1,310</text>
+        <text class="stat-value stat-c-12" x="600" y="668">1,429</text>
+        <text class="stat-value stat-c-13" x="600" y="668">1,548</text>
+        <text class="stat-value stat-c-14" x="600" y="668">1,667</text>
+        <text class="stat-value stat-c-15" x="600" y="668">1,786</text>
       </g>
       <text class="stat-label" x="905" y="618">REPO STARS</text>
       <g>
