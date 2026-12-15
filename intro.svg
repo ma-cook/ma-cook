@@ -304,19 +304,19 @@
         <text class="stat-value stat-c-0" x="600" y="668">0</text>
         <text class="stat-value stat-c-1" x="600" y="668">122</text>
         <text class="stat-value stat-c-2" x="600" y="668">244</text>
-        <text class="stat-value stat-c-3" x="600" y="668">365</text>
-        <text class="stat-value stat-c-4" x="600" y="668">487</text>
-        <text class="stat-value stat-c-5" x="600" y="668">609</text>
-        <text class="stat-value stat-c-6" x="600" y="668">731</text>
-        <text class="stat-value stat-c-7" x="600" y="668">853</text>
-        <text class="stat-value stat-c-8" x="600" y="668">974</text>
-        <text class="stat-value stat-c-9" x="600" y="668">1,096</text>
-        <text class="stat-value stat-c-10" x="600" y="668">1,218</text>
-        <text class="stat-value stat-c-11" x="600" y="668">1,340</text>
-        <text class="stat-value stat-c-12" x="600" y="668">1,462</text>
-        <text class="stat-value stat-c-13" x="600" y="668">1,583</text>
-        <text class="stat-value stat-c-14" x="600" y="668">1,705</text>
-        <text class="stat-value stat-c-15" x="600" y="668">1,827</text>
+        <text class="stat-value stat-c-3" x="600" y="668">366</text>
+        <text class="stat-value stat-c-4" x="600" y="668">488</text>
+        <text class="stat-value stat-c-5" x="600" y="668">610</text>
+        <text class="stat-value stat-c-6" x="600" y="668">732</text>
+        <text class="stat-value stat-c-7" x="600" y="668">854</text>
+        <text class="stat-value stat-c-8" x="600" y="668">976</text>
+        <text class="stat-value stat-c-9" x="600" y="668">1,098</text>
+        <text class="stat-value stat-c-10" x="600" y="668">1,220</text>
+        <text class="stat-value stat-c-11" x="600" y="668">1,342</text>
+        <text class="stat-value stat-c-12" x="600" y="668">1,464</text>
+        <text class="stat-value stat-c-13" x="600" y="668">1,586</text>
+        <text class="stat-value stat-c-14" x="600" y="668">1,708</text>
+        <text class="stat-value stat-c-15" x="600" y="668">1,830</text>
       </g>
       <text class="stat-label" x="905" y="618">REPO STARS</text>
       <g>
