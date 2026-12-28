@@ -309,14 +309,14 @@
         <text class="stat-value stat-c-5" x="600" y="668">615</text>
         <text class="stat-value stat-c-6" x="600" y="668">738</text>
         <text class="stat-value stat-c-7" x="600" y="668">861</text>
-        <text class="stat-value stat-c-8" x="600" y="668">983</text>
-        <text class="stat-value stat-c-9" x="600" y="668">1,106</text>
-        <text class="stat-value stat-c-10" x="600" y="668">1,229</text>
-        <text class="stat-value stat-c-11" x="600" y="668">1,352</text>
-        <text class="stat-value stat-c-12" x="600" y="668">1,475</text>
-        <text class="stat-value stat-c-13" x="600" y="668">1,598</text>
-        <text class="stat-value stat-c-14" x="600" y="668">1,721</text>
-        <text class="stat-value stat-c-15" x="600" y="668">1,844</text>
+        <text class="stat-value stat-c-8" x="600" y="668">985</text>
+        <text class="stat-value stat-c-9" x="600" y="668">1,108</text>
+        <text class="stat-value stat-c-10" x="600" y="668">1,231</text>
+        <text class="stat-value stat-c-11" x="600" y="668">1,354</text>
+        <text class="stat-value stat-c-12" x="600" y="668">1,477</text>
+        <text class="stat-value stat-c-13" x="600" y="668">1,600</text>
+        <text class="stat-value stat-c-14" x="600" y="668">1,723</text>
+        <text class="stat-value stat-c-15" x="600" y="668">1,846</text>
       </g>
       <text class="stat-label" x="905" y="618">REPO STARS</text>
       <g>
@@ -324,13 +324,13 @@
         <text class="stat-value stat-s-1" x="905" y="668">1</text>
         <text class="stat-value stat-s-2" x="905" y="668">3</text>
         <text class="stat-value stat-s-3" x="905" y="668">4</text>
-        <text class="stat-value stat-s-4" x="905" y="668">5</text>
+        <text class="stat-value stat-s-4" x="905" y="668">6</text>
         <text class="stat-value stat-s-5" x="905" y="668">7</text>
         <text class="stat-value stat-s-6" x="905" y="668">8</text>
-        <text class="stat-value stat-s-7" x="905" y="668">9</text>
-        <text class="stat-value stat-s-8" x="905" y="668">10</text>
-        <text class="stat-value stat-s-9" x="905" y="668">12</text>
-        <text class="stat-value stat-s-10" x="905" y="668">13</text>
+        <text class="stat-value stat-s-7" x="905" y="668">10</text>
+        <text class="stat-value stat-s-8" x="905" y="668">11</text>
+        <text class="stat-value stat-s-9" x="905" y="668">13</text>
+        <text class="stat-value stat-s-10" x="905" y="668">14</text>
       </g>
     </g>
   </g>
