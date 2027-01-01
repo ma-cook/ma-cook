@@ -309,14 +309,14 @@
         <text class="stat-value stat-c-5" x="600" y="668">625</text>
         <text class="stat-value stat-c-6" x="600" y="668">750</text>
         <text class="stat-value stat-c-7" x="600" y="668">875</text>
-        <text class="stat-value stat-c-8" x="600" y="668">999</text>
-        <text class="stat-value stat-c-9" x="600" y="668">1,124</text>
-        <text class="stat-value stat-c-10" x="600" y="668">1,249</text>
-        <text class="stat-value stat-c-11" x="600" y="668">1,374</text>
-        <text class="stat-value stat-c-12" x="600" y="668">1,499</text>
-        <text class="stat-value stat-c-13" x="600" y="668">1,624</text>
-        <text class="stat-value stat-c-14" x="600" y="668">1,749</text>
-        <text class="stat-value stat-c-15" x="600" y="668">1,874</text>
+        <text class="stat-value stat-c-8" x="600" y="668">1,000</text>
+        <text class="stat-value stat-c-9" x="600" y="668">1,125</text>
+        <text class="stat-value stat-c-10" x="600" y="668">1,250</text>
+        <text class="stat-value stat-c-11" x="600" y="668">1,375</text>
+        <text class="stat-value stat-c-12" x="600" y="668">1,500</text>
+        <text class="stat-value stat-c-13" x="600" y="668">1,625</text>
+        <text class="stat-value stat-c-14" x="600" y="668">1,750</text>
+        <text class="stat-value stat-c-15" x="600" y="668">1,875</text>
       </g>
       <text class="stat-label" x="905" y="618">REPO STARS</text>
       <g>
