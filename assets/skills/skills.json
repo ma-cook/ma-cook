@@ -1,90 +1,102 @@
 {
-  "generatedAt": "2027-01-01T06:29:56.566Z",
+  "generatedAt": "2027-01-02T06:26:34.137Z",
   "username": "ma-cook",
-  "repositoryCount": 30,
+  "repositoryCount": 31,
   "forksExcluded": true,
   "totals": {
     "years": 6,
-    "commits": 1875,
+    "commits": 1887,
     "stars": 14
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 6338143,
-      "share": 0.5404889395842849,
+      "share": 0.5140116928939447,
       "color": "#f1e05a"
     },
     {
       "name": "C++",
-      "bytes": 4365575,
-      "share": 0.3722770222170223,
+      "bytes": 4947883,
+      "share": 0.4012641742338678,
       "color": "#f34b7d"
     },
     {
       "name": "TypeScript",
       "bytes": 702917,
-      "share": 0.05994166807939909,
+      "share": 0.05700527065008361,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
       "bytes": 199163,
-      "share": 0.016983744083152577,
+      "share": 0.016151751513311816,
       "color": "#563d7c"
     },
     {
       "name": "HTML",
       "bytes": 39158,
-      "share": 0.0033392218976822435,
+      "share": 0.0031756414884203596,
       "color": "#e34c26"
     },
     {
       "name": "GLSL",
-      "bytes": 27075,
-      "share": 0.0023088368374213886,
+      "bytes": 28112,
+      "share": 0.002279831286645721,
       "color": "#5686a5"
     },
     {
       "name": "PowerShell",
       "bytes": 20099,
-      "share": 0.00171395426021542,
+      "share": 0.0016299917839460853,
       "color": "#5391fe"
     },
     {
       "name": "Rust",
       "bytes": 13168,
-      "share": 0.0011229090849553037,
+      "share": 0.0010679004831584682,
       "color": "#dea584"
+    },
+    {
+      "name": "Zig",
+      "bytes": 13051,
+      "share": 0.0010584119992178894,
+      "color": "#8b949e"
     },
     {
       "name": "Shell",
       "bytes": 9192,
-      "share": 0.0007838533041395164,
+      "share": 0.0007454542254854677,
       "color": "#89e051"
     },
     {
       "name": "PLpgSQL",
       "bytes": 7208,
-      "share": 0.0006146665161268096,
+      "share": 0.0005845554892623206,
       "color": "#336790"
+    },
+    {
+      "name": "C",
+      "bytes": 4603,
+      "share": 0.00037329479981610184,
+      "color": "#555555"
+    },
+    {
+      "name": "CMake",
+      "bytes": 4371,
+      "share": 0.0003544800282416209,
+      "color": "#8b949e"
     },
     {
       "name": "HCL",
       "bytes": 2616,
-      "share": 0.00022308096645223832,
+      "share": 0.0002121527691329399,
       "color": "#844FBA"
-    },
-    {
-      "name": "CMake",
-      "bytes": 1317,
-      "share": 0.00011230796361528972,
-      "color": "#8b949e"
     },
     {
       "name": "Dockerfile",
       "bytes": 1053,
-      "share": 0.00008979520553295374,
+      "share": 0.00008539635546520861,
       "color": "#384d54"
     }
   ]
